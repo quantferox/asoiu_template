@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 <div align="center">
 <pre>
  █████╗ ███████╗ ██████╗ ██╗██╗   ██╗    ██╗    ██╗███████╗██████╗ 
@@ -10,6 +11,9 @@
 </div>
 
 ## 🌟 ASOIU - Azerbaijan State Oil and Industry University (Front-End)
+=======
+1## 🌟 ASOIU - Azerbaijan State Oil and Industry University (Front-End)
+>>>>>>> cc604979f0783b3768705c24179d0f0947a15b53
 
 Azerbaijan State Oil and Industry University (ASOIU) offers top-tier engineering education across
 bachelor's, master's, and doctoral programs. With modern facilities, international collaborations, and strong
